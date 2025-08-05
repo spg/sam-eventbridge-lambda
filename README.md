@@ -64,13 +64,13 @@ aws logs describe-log-groups --log-group-name-prefix "/aws/lambda/eventbridge-la
 ## Configuration
 
 ### Changing the Schedule
-To modify the execution frequency, update the `Schedule` property in `template.yaml`:
+To modify the execution frequency, update the `ScheduleExpression` property in `template.yaml`:
 
 ```yaml
-Schedule: "rate(1 minute)"  # Every minute
-Schedule: "rate(5 minutes)" # Every 5 minutes
-Schedule: "rate(1 hour)"    # Every hour
-Schedule: "cron(0 9 * * ? *)" # Every day at 9:00 AM UTC
+ScheduleExpression: "rate(1 minute)"  # Every minute
+ScheduleExpression: "rate(5 minutes)" # Every 5 minutes
+ScheduleExpression: "rate(1 hour)"    # Every hour
+ScheduleExpression: "cron(0 9 * * ? *)" # Every day at 9:00 AM UTC
 ```
 
 ### CRON Expression Examples
