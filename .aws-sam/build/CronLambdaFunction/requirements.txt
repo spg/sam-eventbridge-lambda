@@ -1,0 +1,4 @@
+# No external dependencies required for this basic example
+# Add your dependencies here if needed, for example:
+# boto3==1.34.0
+# requests==2.31.0
