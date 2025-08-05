@@ -22,12 +22,9 @@ Resources:
         - x86_64
       Events:
         CronEvent:
-          Type: EventBridgeRule # More info about EventBridge Rule: https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-property-function-eventbridgerule.html
+          Type: ScheduleV2
           Properties:
-            Pattern:
-              source:
-                - "aws.events"
-            Schedule: "rate(1 minute)"
+            ScheduleExpression: "rate(1 minute)"
             Description: "Trigger Lambda function every minute"
 
 Outputs:

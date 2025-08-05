@@ -18,7 +18,7 @@ capabilities = "CAPABILITY_IAM"
 confirm_changeset = true
 resolve_s3 = true
 s3_prefix = "eventbridge-lambda-cron"
-region = "us-east-1"
+region = "ca-central-1"
 image_repositories = []
 
 [default.package.parameters]

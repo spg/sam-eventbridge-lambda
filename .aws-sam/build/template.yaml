@@ -20,12 +20,9 @@ Resources:
       - x86_64
       Events:
         CronEvent:
-          Type: EventBridgeRule
+          Type: ScheduleV2
           Properties:
-            Pattern:
-              source:
-              - aws.events
-            Schedule: rate(1 minute)
+            ScheduleExpression: rate(1 minute)
             Description: Trigger Lambda function every minute
     Metadata:
       SamResourceId: CronLambdaFunction
